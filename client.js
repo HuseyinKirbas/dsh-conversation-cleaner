@@ -237,6 +237,34 @@ window.__ModuleLoader__.load({
         currentTag: 'aberta',
         total: '{count} conversas',
       },
+      tr: {
+        delete: 'Sohbeti kalıcı olarak sil',
+        deleteMenu: 'Sohbeti kalıcı olarak sil',
+        cleanup: 'Eski sohbetleri temizle',
+        newChat: 'Yeni sohbet',
+        untitled: 'Adsız sohbet',
+        blankTag: 'boş',
+        close: 'Kapat',
+        cancel: 'Vazgeç',
+        confirmTitle: 'Sohbet kalıcı olarak silinsin mi?',
+        confirmDesc: '“{title}” sohbeti ve ona bağlı alt konuşmalar kalıcı olarak silinecek. Bu işlem geri alınamaz. Çalışma klasöründeki dosyalar korunur.',
+        currentNote: 'Bu sohbet şu an açık. Silindikten sonra aynı çalışma alanında yeni bir sohbet açılır.',
+        confirmAction: 'Kalıcı olarak sil',
+        deleting: 'Siliniyor…',
+        bulkTitle: 'Eski sohbetleri temizle',
+        bulkDesc: 'Silmek istediğin sohbetleri seç. Silme kalıcıdır; seçilen sohbetlerin geçmişi ve varsa alt konuşmaları kaldırılır. Çalışma klasöründeki dosyalar korunur. Açık sohbeti de seçersen, silindikten sonra yeni bir sohbet açılır.',
+        selectAll: 'Tümünü seç',
+        selectOld: '30 günden eski',
+        clearSelection: 'Seçimi temizle',
+        deleteSelected: 'Seçilenleri sil ({count})',
+        noSessions: 'Silinecek sohbet bulunamadı.',
+        progress: 'Siliniyor… {done}/{total}',
+        someFailed: 'Bazı sohbetler silinemedi: {message}',
+        deleteFailed: 'Sohbet silinemedi: {message}',
+        rowCheckbox: 'Silmek için seç',
+        currentTag: 'açık',
+        total: '{count} sohbet',
+      },
     }
 
     const identity = value => value
@@ -683,6 +711,10 @@ window.__ModuleLoader__.load({
     return {
       inject: ['slots', 'remote', 'sessions', 'locale', 'uiWorkspace', 'workspaces'],
       apply(ctx) {
+        ctx.effect(
+          () => ctx.locale.addLanguage({ id: 'tr', label: 'Türkçe', fallback: 'en' }),
+          'conversation-cleaner: Turkish language',
+        )
         ctx.effect(() => ctx.locale.register(NS, DICTS), 'conversation-cleaner: dictionaries')
 
         const mounted = ctx.remote.$mount({

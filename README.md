@@ -14,7 +14,7 @@ Permanently delete conversations from the **DeepSeek Harness (DSH)** sidebar —
 - **Empty drafts included** — blank conversations that have no messages yet can be removed from the bulk dialog.
 - **Safe confirmation** — clearly states that deletion is permanent and that files in the working folder are not touched.
 - **Automatic replacement** — if the currently open conversation is deleted, a new conversation opens in the same workspace.
-- **Follows DSH language** — English, Chinese (Simplified), Japanese, Spanish, French, German, Russian, and Portuguese are built in.
+- **Follows DSH language** — English, Chinese (Simplified), Japanese, Spanish, French, German, Russian, Portuguese, and Turkish are built in.
 - **No dependencies, no build step, no network access** — one small local DSH bundle.
 
 ## Requirements
@@ -26,13 +26,13 @@ Permanently delete conversations from the **DeepSeek Harness (DSH)** sidebar —
 
 ### Option 1 — Install the release package (recommended)
 
-1. Download [`dsh-conversation-cleaner-1.1.0.tgz`](https://github.com/HuseyinKirbas/dsh-conversation-cleaner/releases/latest) from **Releases** and save it anywhere on your computer.
+1. Download [`dsh-conversation-cleaner-1.1.1.tgz`](https://github.com/HuseyinKirbas/dsh-conversation-cleaner/releases/latest) from **Releases** and save it anywhere on your computer.
 2. Open DSH and go to **Plugins** in the sidebar.
 3. Click **Add plugin** at the top right.
 4. Paste the full path to the downloaded file into the package field, for example:
 
    ```text
-   C:\Users\YourName\Downloads\dsh-conversation-cleaner-1.1.0.tgz
+   C:\Users\YourName\Downloads\dsh-conversation-cleaner-1.1.1.tgz
    ```
 
 5. Press **Enter** or click **Install**.
@@ -41,7 +41,7 @@ Permanently delete conversations from the **DeepSeek Harness (DSH)** sidebar —
 You can also ask the DSH agent:
 
 ```text
-Install the DSH plugin from C:\Users\YourName\Downloads\dsh-conversation-cleaner-1.1.0.tgz
+Install the DSH plugin from C:\Users\YourName\Downloads\dsh-conversation-cleaner-1.1.1.tgz
 ```
 
 ### Option 2 — Install from source
@@ -94,6 +94,9 @@ The plugin does not force a language. It registers dictionaries in its own names
 | German | `de` |
 | Russian | `ru` |
 | Portuguese | `pt` |
+| Turkish | `tr` |
+
+The bundle also registers a selectable **Türkçe** (`tr`, fallback `en`) language definition, so Turkish can be chosen in DSH Settings → General → Language. Other DSH strings use the English fallback; the plugin’s own controls are fully translated.
 
 ## How it works
 
@@ -112,7 +115,7 @@ No background service, telemetry, external requests, or extra packages are added
 ├── cordis.patch.yml      # Bundle entry
 ├── package.json          # DSH bundle manifest
 ├── icon.svg              # Plugin icon
-├── locale/               # Plugin Manager metadata (8 languages)
+├── locale/               # Plugin Manager metadata (9 languages)
 ├── README.md
 ├── CHANGELOG.md
 └── LICENSE

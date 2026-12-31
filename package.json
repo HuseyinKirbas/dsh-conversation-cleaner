@@ -1,6 +1,6 @@
 {
   "name": "dsh-conversation-cleaner",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "Adds permanent conversation deletion buttons, a bulk cleanup dialog, and UI localization that follows DSH.",
   "icon": "./icon.svg",

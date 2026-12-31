@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sohbet temizleyici",
+    "description": "Dolu her sohbet satırına bir çöp kutusu düğmesi, satır menüsüne 'Sohbeti kalıcı olarak sil' seçeneği ve kenar çubuğunun altına 'Eski sohbetleri temizle' düğmesi ekler. Tek bir sohbeti onaylayarak silebilir ya da toplu temizleme penceresinden birden çok sohbeti (boş taslaklar dahil) seçip silebilirsin. Silme kalıcıdır: sohbet geçmişi ve varsa alt konuşmalar kaldırılır; çalışma klasöründeki dosyalar korunur. Arayüz DSH'de seçili dili izler."
+  }
+}

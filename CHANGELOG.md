@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 — 2026-12-31
+
+- Added Turkish UI localization, Turkish Plugin Manager metadata, and a selectable `Türkçe` (`tr`) DSH language definition with English fallback.
+- Added Turkish to the documented interface languages.
+
 ## 1.1.0 — 2026-12-31
 
 - UI now follows the language selected in DSH (English, Chinese (Simplified), Japanese, Spanish, French, German, Russian, Portuguese).
