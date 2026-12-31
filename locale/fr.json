@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Nettoyeur de conversations",
+    "description": "Ajoute une corbeille sur chaque ligne de conversation non vide, l'entrée « Supprimer définitivement la conversation » dans le menu de la ligne et un bouton « Nettoyer les anciennes conversations » en bas de la barre latérale. Permet de confirmer une suppression individuelle ou de sélectionner plusieurs conversations, brouillons vides compris, pour les supprimer ensemble. La suppression est définitive : l'historique et les éventuelles conversations dérivées (sous-agents ou latérales) sont supprimés, tandis que les fichiers du dossier de travail restent intacts. L'interface suit la langue sélectionnée dans DSH."
+  }
+}

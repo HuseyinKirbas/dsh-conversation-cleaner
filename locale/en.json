@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation cleaner",
+    "description": "Adds a trash button to every non-empty conversation row, a matching 'Delete conversation permanently' item in the row menu, and a 'Clean up old conversations' button at the bottom of the sidebar. Confirm a single deletion or select several conversations (empty drafts included) and delete them together. Deletion is permanent: the conversation history and any subagent or side conversations under it are removed, while files in the working folder stay untouched. The interface follows the language selected in DSH."
+  }
+}

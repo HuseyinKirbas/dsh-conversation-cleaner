@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Unterhaltungen bereinigen",
+    "description": "Fügt jeder nicht leeren Unterhaltungszeile eine Papierkorb-Schaltfläche, dem Zeilenmenü „Unterhaltung endgültig löschen“ und der Seitenleiste unten „Alte Unterhaltungen bereinigen“ hinzu. Einzelne Unterhaltungen lassen sich nach Bestätigung löschen; im Bereinigungsdialog können mehrere Unterhaltungen samt leerer Entwürfe ausgewählt werden. Das Löschen ist endgültig: Verlauf sowie zugehörige Unteragenten- oder Nebenunterhaltungen werden entfernt, Dateien im Arbeitsordner bleiben erhalten. Die Oberfläche folgt der in DSH gewählten Sprache."
+  }
+}

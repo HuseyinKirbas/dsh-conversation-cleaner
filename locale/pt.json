@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Limpador de conversas",
+    "description": "Adiciona um botão de lixeira a cada conversa não vazia, a opção «Excluir conversa permanentemente» no menu da linha e o botão «Limpar conversas antigas» no rodapé da barra lateral. Permite confirmar uma exclusão individual ou selecionar várias conversas, incluindo rascunhos vazios, para excluí-las juntas. A exclusão é permanente: o histórico e as conversas derivadas (subagentes ou laterais) são removidos, mas os arquivos da pasta de trabalho são mantidos. A interface segue o idioma escolhido no DSH."
+  }
+}

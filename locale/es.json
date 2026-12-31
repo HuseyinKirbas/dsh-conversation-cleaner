@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Limpiador de conversaciones",
+    "description": "Añade un botón de papelera a cada conversación no vacía, la opción «Eliminar conversación permanentemente» en el menú de la fila y el botón «Limpiar conversaciones antiguas» al pie de la barra lateral. Permite confirmar una eliminación individual o seleccionar varias conversaciones, incluidos borradores vacíos, y borrarlas juntas. La eliminación es permanente: se eliminan el historial y las conversaciones derivadas (subagentes o laterales), mientras que los archivos de la carpeta de trabajo se conservan. La interfaz sigue el idioma seleccionado en DSH."
+  }
+}
